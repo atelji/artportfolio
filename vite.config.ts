@@ -5,4 +5,6 @@ import {defineConfig} from 'vite';
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   build: {target: 'es2020'},
+  base: '/artportfolio/',
 });
+
